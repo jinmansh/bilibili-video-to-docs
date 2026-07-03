@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime outputs
+outputs/
+work/
+*_render/
+
+# Local ASR dependencies and caches
+.tmp_asr_pkgs/
+.tmp_hf_cache/
+.tmp_pip_cache/
+
+# Generated media and documents
+*.m4a
+*.mp3
+*.mp4
+*.wav
+*.aac
+*.flac
+*.docx
+*_原始转写稿.txt
+*_逐字对话稿.md
+*_专题访谈稿.md
+asr_segments.json
+video_metadata.json
+subtitle_raw.json
+
+# Secrets
+cookies.txt
+.env

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilibili Video To Docs"
+  short_description: "Convert Bilibili videos into transcript documents"
+  default_prompt: "Use $bilibili-video-to-docs to turn a Bilibili video link into transcript and interview documents."
